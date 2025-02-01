@@ -1,0 +1,28 @@
+# NFT-Marketplace
+
+Nft Marketplace - A decentralized NFT marketplace on Ethereum.
+
+## Features
+
+- ERC721 NFT standard
+- Create and list NFTs
+- Purchase NFTs
+- Marketplace functionality
+- OpenZeppelin security
+
+## Installation
+
+\`\`\`bash
+npm install
+\`\`\`
+
+## Usage
+
+\`\`\`bash
+npx hardhat compile
+npx hardhat test
+\`\`\`
+
+## License
+
+MIT
